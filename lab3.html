@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab 3</title>
+    <style>
+        body{
+            background-color: #f0f7f8;
+        }
+        h2{
+            padding: 10px 15px;
+        }
+        .container{
+            padding: 10px 15px;
+            display: flex;
+            gap:20px;
+            align-items: center;
+        }
+        .box1,.box2{
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,.2);
+            width: 200px;
+            padding: 10px 15px;
+            height: 230px;
+        }
+        .pp{
+            background-color: #e8eced;
+            padding: 5px 10px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+       
+        .btns{
+            display: flex;
+            flex-direction: column;
+            gap:8px;
+        }
+        .btns button{
+            border-radius: 5px;
+            border: none;
+            background-color: #127954;
+            color: white;
+            padding: 4px 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h2>Move Elements Between Boxes</h2>
+    <div class="container">
+        <div class="box1">
+            <h4>Available</h4>
+            <div class="choices">
+            <p class="pp">HTML</p>
+            <p class="pp">Css</p>
+            <p class="pp">Javascripit</p>
+            <p class="pp">React</p>
+            </div>
+        </div>
+
+        <div class="btns">
+            <button id="move">➡️Move</button>
+            <button id="back">⬅️Back</button>
+        </div>
+
+        <div class="box2">
+            <h4>Selected</h4>
+            <div class="choices2">
+
+            </div>
+
+        </div>
+    </div>
+    <script src="lab3.js"></script>
+</body>
+</html>

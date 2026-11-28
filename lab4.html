@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <style>
+        body{
+            background-color: #6a73d3;
+        }
+        .container{
+            margin: 250px auto;
+            background-color: white;
+            width: 20%;
+            border-radius: 10px;
+            padding: 10px 20px;
+            text-align: center;
+        }
+        .inps{
+            margin-bottom: 10px;
+        }
+        input{
+            width: 80%;
+            padding: 6px;
+            outline: none;
+            border-radius: 5px;
+            border: gray 1px solid;
+        }
+        .add{
+            background-color: #6082ef;
+            padding:  6px;
+            border-radius: 5px;
+            color: white;
+            outline: none;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .con{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #f3f5f4;
+            margin: 5px 2px;
+            border-radius: 10px;
+            padding: 2px 5px;
+
+        }
+        .delete{
+            background-color: #f02a3a;
+            padding: 5px 6px;
+            color: white;
+            outline: none;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>To Do List 📝</h2>
+
+        <div class="inps">
+            <input type="text" placeholder="Enter a Task..." id="task">
+            <button class="add" id="add">Add</button>
+        </div>
+
+
+        <div class="list">
+
+        </div>
+        <script src="lab4.js"></script>
+    </div>
+</body>
+</html>

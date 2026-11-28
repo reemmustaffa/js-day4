@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students</title>
+    <style>
+        body{
+            background-color: #efefef;
+        }
+       .container {
+        margin: 100px auto;
+        width: 50%;
+        background-color: white;
+        text-align: center;
+        padding: 20px;
+        border-radius: 10px;
+    }
+    .title{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+    }
+
+       table {
+        width: 100%;
+        margin-top: 15px;
+        text-align: center;
+        border-collapse: collapse;
+    }
+
+    td, th {
+        padding: 10px 5px;
+        border: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #667eea;
+        color: white;
+    }
+       label {
+        display: inline-block;
+        margin-bottom: 5px;
+    }
+        input, select {
+        width: 250px;
+        padding: 8px;
+        margin-bottom: 15px;
+        border-radius: 7px;
+        border: 1px solid gray;
+        outline: none;
+    }
+    select{
+        cursor: pointer;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+            <div class="box">
+                <label>Search by name or course</label>
+
+    <input type="text" id="user" placeholder="search by name or course ">
+            </div>
+
+   <div class="box">
+     <label>sort by name or age</label>
+     <select id="sort">
+        <option value="">-sorting -</option>
+        <option value="1">sort by age</option>
+        <option value="2">sort by name</option>
+     </select>
+   </div>
+        </div>
+     <div id="tableContainer"></div>
+    </div>
+
+    <script src="lab5.js"></script>
+
+    
+</body>
+</html>
